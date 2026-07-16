@@ -35,6 +35,8 @@ Public-safe current proof is the HackenProof aggregate above: 7 paid reports acr
 
 ## Public Work
 
+- [`PUBLIC_RECEIPTS.md`](PUBLIC_RECEIPTS.md) - current public proof links and receipt boundaries
+- [`CASE_STUDY_TEMPLATE.md`](CASE_STUDY_TEMPLATE.md) - redacted format for approved public disclosures
 - [`web3-security-research-methodology`](https://github.com/sftwrstef/web3-security-research-methodology) - research process, report structure, triage gates, and audit workflow notes
 - [`cosmwasm-ante-gas-boundary`](https://github.com/sftwrstef/cosmwasm-ante-gas-boundary) - CosmWasm ante-handler gas boundary research harness
 - [`HackenProof profile`](https://hackenproof.com/hackers/0xsftwr) - current public security researcher receipts

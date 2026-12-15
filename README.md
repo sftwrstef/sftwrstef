@@ -1,61 +1,45 @@
 # SFTWR Labs / 0xSFTWR
 
-`web3 security | protocol logic | bridge accounting | perps | escrow flows | invariant breaks`
+I’m an independent security researcher focused on smart contracts, cross-chain infrastructure, and application security.
 
-I find protocol bugs where value, authority, or finality has already moved and the accounting stops agreeing with reality.
+Most of my protocol work starts with a simple question. When funds move, do both sides agree on who owns them and who can recover them?
 
-Public proof lives on HackenProof. Public methodology and redacted research notes live here.
+## Selected disclosures
 
-## Public Receipts
+### [CVE-2026-137267 · WP Fastest Cache](https://www.wordfence.com/threat-intel/vulnerabilities/id/9d9b2e80-df8f-46cc-823e-e8fc647ff602)
 
-Checked 2026-07-16.
+I reported a caching issue that could expose one shopper’s WooCommerce mini-cart information to another visitor. During regression testing, I reproduced the issue in a later release and followed up with Wordfence about the affected versions.
 
-- HackenProof: [`@0xsftwr`](https://hackenproof.com/hackers/0xsftwr)
-- Rank 109, reputation 694, 31 influenced programs
-- 7 paid reports: 1 Critical, 1 High, 2 Medium, 3 Low
-- Public disclosed Critical in Overlayer SC DualDefense Audit: `_credit()` underflow reverts hub receive path and can permanently lock bridged funds
-- Current HackenProof leaderboard placements checked: #1 Hyperbridge, #2 STBL, #4 SuperEarn, #5 Zeko
-- Achievements shown publicly: Fatality, First Blood
-- Credentials listed publicly: Security+ / Network+ / B.A.S. Network Security & Forensics
+Wordfence credited SFTWR Labs in the December 14, 2026 disclosure. The issue affected versions through 1.5.6 and was fixed in 1.5.7.
 
-## What I Work On
+[Wordfence advisory](https://www.wordfence.com/threat-intel/vulnerabilities/id/9d9b2e80-df8f-46cc-823e-e8fc647ff602) · [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-137267)
 
-- Bridge accounting and finality assumptions
-- Cross-chain state proofs, consensus updates, and message settlement
-- Perps/order-flow logic where intent, margin, and execution diverge
-- Escrow queues, refund paths, and stuck-value recovery failures
-- Allowance, blocklist, and authority edge cases that move clean-user value
-- Invariant breaks with real state transition proof, not preview-only mismatches
+### [Overlayer SC DualDefense Audit · Critical](https://hackenproof.com/hackers/0xsftwr)
 
-## Validated Findings
+I reported a cross-chain accounting error that could permanently lock bridged funds. The report is public on HackenProof.
 
-The complete finding list is not public. I only publish report details when the sponsor or platform has approved disclosure.
+## Research record
 
-Public-safe current proof is the HackenProof aggregate above: 7 paid reports across Critical, High, Medium, and Low severity, plus one disclosed Critical report card. Private report titles, ticket IDs, PoCs, and root causes stay private until disclosure status changes.
+As of December 15, 2026, [HackenProof](https://hackenproof.com/hackers/0xsftwr) lists **16 paid reports** across four severity levels, including **3 Critical and 4 High**. I ranked **#72** globally and participated in 43 programs.
 
-## Public Work
+[Public disclosures, severity breakdown, and program rankings](PUBLIC_RECEIPTS.md)
 
-- [`PUBLIC_RECEIPTS.md`](PUBLIC_RECEIPTS.md) - current public proof links and receipt boundaries
-- [`CASE_STUDY_TEMPLATE.md`](CASE_STUDY_TEMPLATE.md) - redacted format for approved public disclosures
-- [`web3-security-research-methodology`](https://github.com/sftwrstef/web3-security-research-methodology) - research process, report structure, triage gates, and audit workflow notes
-- [`cosmwasm-ante-gas-boundary`](https://github.com/sftwrstef/cosmwasm-ante-gas-boundary) - CosmWasm ante-handler gas boundary research harness
-- [`HackenProof profile`](https://hackenproof.com/hackers/0xsftwr) - current public security researcher receipts
+## How I work
 
-## How I Triage
+I review bridge accounting and finality, DeFi settlement, escrow recovery, and authorization. To measure impact, I compare two executions from the same starting state and trace what changed for the user. I look at who lost funds or control, how much they lost, and whether they can recover it.
 
-I do not treat mechanics as impact by default. A finding has to survive the boring questions:
+I document affected versions, report findings privately, and retest fixes for regressions. I share individual reports only after disclosure is authorized.
 
-- Who loses value, authority, or recovery power?
-- What is the strongest truthful control from the same state?
-- What is the incremental loss caused only by the bug?
-- Can the attacker reach the state rationally and profitably?
-- Is recovery manual, automatic, partial, or impossible?
+## Public work
 
-The reports that matter are the ones where the final state is worse, measurable, and attributable.
+- [Web3 security research methodology](https://github.com/sftwrstef/web3-security-research-methodology)
+- [CosmWasm ante-handler gas boundary research](https://github.com/sftwrstef/cosmwasm-ante-gas-boundary)
+- [Case study template](CASE_STUDY_TEMPLATE.md)
 
-## Contact
+## Background and contact
 
-- X: [`@0xsftwr`](https://x.com/0xsftwr)
-- HackenProof: [`@0xsftwr`](https://hackenproof.com/hackers/0xsftwr)
+Security+ · Network+ · B.A.S. Network Security & Forensics
 
-Available for protocol review, invariant-focused audit work, and security research on web3 systems where accounting matters.
+Open to protocol audits and collaborative security research.
+
+[X · @0xsftwr](https://x.com/0xsftwr) · [HackenProof · @0xsftwr](https://hackenproof.com/hackers/0xsftwr)

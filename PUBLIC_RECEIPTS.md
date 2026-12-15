@@ -1,54 +1,63 @@
-# Public Receipts
+# Public research receipts
 
-Checked 2026-07-16.
+Last reviewed December 15, 2026. This page covers published disclosures and public platform statistics.
 
-This file tracks public-safe proof only. Private report details stay private until sponsor or platform disclosure approval.
+## CVE-2026-137267 · WP Fastest Cache
 
-## Primary Profile
+I reported a sensitive information exposure issue through Wordfence. Shared page caching could expose one shopper’s WooCommerce mini-cart information to another visitor.
 
-- HackenProof: https://hackenproof.com/hackers/0xsftwr
-- Public profile name: `@0xsftwr`
-- Member since: March 30, 2026
-- Rank: 109
-- Reputation: 694
-- Paid reports: 7
-- Severity mix: 1 Critical, 1 High, 2 Medium, 3 Low
-- Influenced programs: 31
-- Achievements: Fatality, First Blood
-- Public bio includes: web3 protocol logic, bridge accounting, perps, escrow flows, invariant breaks, Security+, Network+, B.A.S. Network Security & Forensics
+### Regression analysis and responsible disclosure
 
-## Disclosed Report
+After reviewing the changes in 1.5.4, I reproduced the issue again in 1.5.5. I followed up with Wordfence so the affected versions could be reassessed. The published advisory covers releases through 1.5.6.
 
-- `Critical: _credit() underflow reverts hub receive path and can permanently lock bridged funds`
-- Company: Overlayer
-- Program: Overlayer SC DualDefense Audit
-- Created on: Apr 10 2026
-- Source: https://hackenproof.com/hackers/0xsftwr
+| Field | Public record |
+| --- | --- |
+| Researcher | SFTWR Labs |
+| Public disclosure | December 14, 2026 |
+| Affected versions | Through 1.5.6 |
+| Patched in | 1.5.7 |
+| CVSS 3.1 | 3.7 (Low) |
 
-## Leaderboard Receipts
+[Wordfence advisory](https://www.wordfence.com/threat-intel/vulnerabilities/id/9d9b2e80-df8f-46cc-823e-e8fc647ff602) · [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-137267) · [Patchstack advisory](https://patchstack.com/database/wordpress/plugin/wp-fastest-cache/vulnerability/wordpress-wp-fastest-cache-wordpress-cache-plugin-plugin-1-5-6-unauthenticated-sensitive-information-exposure-through-cached-values-vulnerability)
 
-- Hyperbridge Protocol: #1 among shown hackers
-  - Source: https://hackenproof.com/programs/hyperbridge-protocol
-- STBL Smart Contracts: #2 among shown hackers
-  - Source: https://hackenproof.com/programs/stbl-smart-contracts
-- SuperEarn Web & Smart Contracts: #4 among shown hackers
-  - Source: https://hackenproof.com/programs/superearn-web-and-smart-contracts
-- Zeko Protocol: #5 among shown hackers
-  - Source: https://hackenproof.com/programs/zeko-protocol
+## Overlayer SC DualDefense Audit · Critical
 
-## Disclosure Boundary
+I reported a cross-chain accounting error that could permanently lock bridged funds. [HackenProof](https://hackenproof.com/hackers/0xsftwr) lists the report under **Disclosed reports** with a creation date of April 10, 2026.
 
-Safe to publish:
+## HackenProof
 
-- Public platform stats
-- Public leaderboard positions
-- Publicly disclosed report cards
-- High-level research focus and methodology
+[0xsftwr](https://hackenproof.com/hackers/0xsftwr) · Verified Security Researcher · Member since March 30, 2026
 
-Do not publish without approval:
+| Metric | July 16, 2026 | December 15, 2026 |
+| --- | ---: | ---: |
+| Global rank | #109 | #72 |
+| Reputation points | 694 | 1,287 |
+| Paid reports | 7 | 16 |
+| Critical | 1 | 3 |
+| High | 1 | 4 |
+| Medium | 2 | 5 |
+| Low | 3 | 4 |
+| Programs | 31 | 43 |
 
-- Private ticket IDs
-- Report titles not visible on public platform pages
-- Private PoC files or exact exploit steps
-- Sponsor-private screenshots or judging portal states
-- Root causes for reports that are not marked public
+HackenProof also lists the Fatality and First Blood achievements. These figures cover HackenProof only.
+
+### Selected program rankings
+
+The [public profile](https://hackenproof.com/hackers/0xsftwr) showed these placements on December 15, 2026.
+
+| Program | Rank |
+| --- | ---: |
+| Push Chain L1 DualDefense Audit | #2 |
+| Hyperbridge Protocol | #3 |
+| NoirWallet | #4 |
+| Starknet Staking | #4 |
+| SuperEarn Web & Smart Contracts | #4 |
+| Quantova | #5 |
+
+## Public work
+
+- [Web3 security research methodology](https://github.com/sftwrstef/web3-security-research-methodology)
+- [CosmWasm ante-handler gas boundary research](https://github.com/sftwrstef/cosmwasm-ante-gas-boundary)
+- [Case study template](CASE_STUDY_TEMPLATE.md)
+
+I publish individual findings only after disclosure is authorized. Private correspondence, report IDs, and unpublished proofs of concept stay confidential.

@@ -1,6 +1,6 @@
 # SFTWR Labs / 0xSFTWR
 
-I’m an independent security researcher focused on smart contracts, cross-chain infrastructure, and application security.
+I’m an independent security researcher focused on smart contracts, cross-chain infrastructure, and application security. I run [SFTWR Labs](https://sftwrlabs.com).
 
 Most of my protocol work starts with a simple question. When funds move, do both sides agree on who owns them and who can recover them?
 
@@ -19,6 +19,8 @@ Wordfence credited SFTWR Labs in the December 14, 2026 disclosure. The issue aff
 I reported a cross-chain accounting error that could permanently lock bridged funds. The report is public on HackenProof.
 
 ## Research record
+
+I have **30+ paid findings** across all platforms. The HackenProof figures below are a subset of that total.
 
 As of December 15, 2026, [HackenProof](https://hackenproof.com/hackers/0xsftwr) lists **16 paid reports** across four severity levels, including **3 Critical and 4 High**. I ranked **#72** globally and participated in 43 programs.
 
@@ -40,6 +42,6 @@ I document affected versions, report findings privately, and retest fixes for re
 
 Security+ · Network+ · B.A.S. Network Security & Forensics
 
-Open to protocol audits and collaborative security research.
+Open to protocol audits and collaborative security research. Email [sftwrlabs@gmail.com](mailto:sftwrlabs@gmail.com?subject=Security%20research%20inquiry).
 
-[X · @0xsftwr](https://x.com/0xsftwr) · [HackenProof · @0xsftwr](https://hackenproof.com/hackers/0xsftwr)
+[sftwrlabs.com](https://sftwrlabs.com) · [X · @0xsftwr](https://x.com/0xsftwr) · [HackenProof · @0xsftwr](https://hackenproof.com/hackers/0xsftwr)

@@ -1,6 +1,6 @@
 # Public research receipts
 
-Last reviewed December 15, 2026. This page covers published disclosures and public platform statistics.
+Platform statistics last reviewed December 15, 2026. Write-ups added December 25, 2026. This page covers published disclosures and public platform statistics.
 
 ## CVE-2026-137267 · WP Fastest Cache
 
@@ -23,6 +23,26 @@ After reviewing the changes in 1.5.4, I reproduced the issue again in 1.5.5. I f
 ## Overlayer SC DualDefense Audit · Critical
 
 I reported a cross-chain accounting error that could permanently lock bridged funds. [HackenProof](https://hackenproof.com/hackers/0xsftwr) lists the report under **Disclosed reports** with a creation date of April 10, 2026.
+
+[Public report](https://hackenproof.com/reports/OVLRSCDD-227) · [Write-up](case-studies/overlayer-bridge-credit-underflow.md)
+
+## Firelight audit competition · High
+
+A withdrawal in the first block of a period could leave paid cover with a zero payout while the staker kept the collateral. Immunefi published the report under [@sftwr](https://reports.immunefi.com/firelight-sep.2026-or-audit-competition/89946-sc-high-period-start-withdrawal-corrupts-collateral-accounting-allowing-settled-cover-to-pay-z).
+
+[Write-up](case-studies/firelight-period-start-withdrawal.md)
+
+## Plether audit competition · High
+
+A public retry could stop a trader from updating a failed stop-loss. Immunefi published the report under [@sftwr](https://reports.immunefi.com/plether/98752-sc-high-public-protection-retries-can-interrupt-eoa-owner-repair-and-increase-closing-losses).
+
+[Write-up](case-studies/plether-protection-retry.md)
+
+## OpenZeppelin Confidential Contracts · Medium
+
+A malicious token could make a confidential vesting wallet share a value calculated from an unrelated private balance. The issue is fixed in 0.3.2, 0.4.2 and 0.5.2. The [public advisory](https://osv.dev/vulnerability/GHSA-29h2-jr22-frmh) does not name a reporter and scores the issue 7.1 (High). The bounty was paid as Medium.
+
+[Write-up](case-studies/openzeppelin-confidential-vesting.md)
 
 ## HackenProof
 

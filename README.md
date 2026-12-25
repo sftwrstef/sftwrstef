@@ -14,9 +14,16 @@ Wordfence credited SFTWR Labs in the December 14, 2026 disclosure. The issue aff
 
 [Wordfence advisory](https://www.wordfence.com/threat-intel/vulnerabilities/id/9d9b2e80-df8f-46cc-823e-e8fc647ff602) · [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-137267)
 
-### [Overlayer SC DualDefense Audit · Critical](https://hackenproof.com/hackers/0xsftwr)
+### Paid findings, explained
 
-I reported a cross-chain accounting error that could permanently lock bridged funds. The report is public on HackenProof.
+| Finding | Severity | Platform |
+| --- | --- | --- |
+| [Overlayer: a bridge counter could block incoming transfers and lock funds](case-studies/overlayer-bridge-credit-underflow.md) | Critical | HackenProof |
+| [Firelight: a period-boundary withdrawal could leave paid cover worth zero](case-studies/firelight-period-start-withdrawal.md) | High | Immunefi |
+| [Plether: a public retry could stop traders from repairing a failed stop-loss](case-studies/plether-protection-retry.md) | High | Immunefi |
+| [OpenZeppelin: a fake token could reveal a confidential vesting balance](case-studies/openzeppelin-confidential-vesting.md) | Medium | Immunefi |
+
+Each write-up covers the broken rule, the root cause, the impact, the limits and the fix.
 
 ## Research record
 
